@@ -93,7 +93,7 @@ function Page() {
       <section className="relative w-full h-[70vh]">
 
         <Image
-          src="/images/destination.jpg"
+          src="/images/dest.jpg"
           alt="Nepal Landscape"
           fill
           className="object-cover"
